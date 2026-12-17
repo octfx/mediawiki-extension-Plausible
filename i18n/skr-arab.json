@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"ext-plausible-desc": "Plausible Analytics کوں مربوط کریندے، جیڑھا Google Analytics دا کھلا ذریعہ تے رازداری دوست متبادل ہے۔",
+	"ext-plausible-exclude-visits": "میݙیاں حاضریاں چھوڑ ݙیوو",
+	"ext-plausible-include-visits": "میݙیاں حاضریاں چھوڑݨ بند کرو",
+	"ext-plausible-notification-visits-excluded": "تہاݙیاں حاضریاں ہݨ چھوڑیاں ویندیاں ہن",
+	"ext-plausible-notification-visits-included": "تہاݙیاں حاضریاں ہݨ شامل کیتیاں ویندیاں ہن"
+}
